@@ -18,7 +18,7 @@ Tools and notebooks for analyzing National Stock Exchange of India (NSE) Derivat
 ├── README.md                                  # Project overview and documentation
 ├── .gitignore                                 # Git ignore patterns
 ├── bhavcopy_analysis.py                       # Bhavcopy processing and trading days calculation
-├── sample_nb.ipynb                            # Interactive notebook for scraping, parsing, and cleaning
+├── nse_vol_surface_analysis.ipynb                            # Interactive notebook for scraping, parsing, and cleaning
 ├── BhavCopy_NSE_FO_0_0_0_20260902_F_0000.csv  # Sample NSE Bhavcopy data
 ├── BhavCopy_NSE_FO_0_0_0_20260902_F_0000.csv.zip
 ├── BhavCopy_NSE_FO_0_0_0_20261016_F_0000.csv.zip
@@ -39,7 +39,7 @@ Run the analysis script:
 ```bash
 python bhavcopy_analysis.py
 ```
-Or launch Jupyter Notebook to run `sample_nb.ipynb`:
+Or launch Jupyter Notebook to run `nse_vol_surface_analysis.ipynb`:
 ```bash
-jupyter notebook sample_nb.ipynb
+jupyter notebook nse_vol_surface_analysis.ipynb
 ```
